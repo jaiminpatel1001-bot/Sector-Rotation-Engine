@@ -5,6 +5,8 @@ __pycache__/
 .env.*
 output/
 research/
+private_data/
 my_prices.csv
+my_memberships.csv
 *.pem
 *.key

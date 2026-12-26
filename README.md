@@ -1,53 +1,67 @@
 # Sector Rotation Engine
 
-Open-source quantitative sector rotation and relative strength engine for Indian stock markets. A dependency-free Python starter with a browser dashboard and CSV output.
+**v0.2 · Open-source quantitative sector rotation and relative strength engine for Indian stock markets.**
+
+A transparent, dependency-free Python research workspace for comparing market indices, primary industries and overlapping investment themes. Built for developers, students and independent researchers who need reproducible calculations rather than black-box scores.
+
+![Synthetic circular rotation radar: 81 numbered industry groups with relative-strength and momentum trails](docs/rotation-radar.svg)
+
+> This preview and the default dashboard use **fictional companies, prices and volumes**. The radial map measures changing relative returns; it cannot identify rupee flows or institutional transactions.
 
 ## Quick start (Python 3.10+)
 
 ```bash
-python engine.py
+git clone https://github.com/jaiminpatel1001-bot/Sector-Rotation-Engine.git
+cd Sector-Rotation-Engine
+python rotation.py
+```
+
+Open `output/dashboard.html` in your browser, or double-click `run_demo.bat` on Windows. Everything runs locally; no API key, subscription, external JavaScript, or server is necessary. To run the original 8-sector v0.1 demo instead, use `python engine.py --out output/v01`.
+
+## What's in v0.2
+
+| Feature | Implementation |
+|---|---|
+| Industry universe | 81 custom groups: 77 mutually exclusive primary groups, four optional overlapping themes, nine categories |
+| Market overview | Six separate Nifty 50, Nifty 500, Bank Nifty, Midcap 150, Smallcap 250 and Microcap 250 charts |
+| Returns | 1D, 1W, 1M, 3M, 6M, 1Y aligned trading-session returns |
+| Relative strength | Benchmark-relative returns; independent group price-index and benchmark-ratio charts |
+| Rotation radar | Circular 81-group map with phase colours, directional five-session trails, clickable group charts and group highlight |
+| Leadership migration | Phase transition matrix and mean category momentum; price-based rotation proxy, not cash flow |
+| Breadth | Percentage of eligible constituents above 20/50/200-session simple moving averages |
+| Volume | Median current volume divided by previous 20-session average; share of valid-volume constituents at or above 1.5x |
+| Stock leadership | Up to five constituents ranked by 63-session relative return |
+| History | Daily relative strength, change and phase history within a 253-session window |
+| Dashboard | Offline browser dashboard: group search, category/kind/phase filters, sortable rankings, individual charts |
+| Exports | Rankings, leaders, market overview, rotation history and excluded-constituent CSV files |
+| Coverage controls | Missing histories excluded, minimum coverage and minimum member thresholds; no fabricated fill values |
+
+## Run with your own data
+
+```bash
+python rotation.py --prices private_data/prices.csv --memberships private_data/memberships.csv --benchmark NIFTY500 --out research
+```
+
+See [Data format and provider integration](docs/data-guide.md). The engine accepts user-authorized historical closing prices and optional share volume. It does not fetch or redistribute exchange/broker feeds. No actual constituent list is bundled; populate the membership CSV using a validated mapping and the [81-group catalog](data/industry_groups.csv). Index identifiers are documented in the data guide.
+
+Every input stock must have one primary group; add optional theme tags separately. Themes are ranked separately, so they do not inflate aggregate primary-sector counts. Use consistent split/dividend adjustment conventions and dates. No live broker API or order execution is implemented.
+
+## How the radar works
+
+- Each numbered dot represents one group; its angle stays fixed.
+- The dashed middle ring is zero 21-session relative return. Outer = benchmark outperformance; inner = underperformance.
+- Colour shows the four relative-strength/momentum phases.
+- The hollow historical dot and arrow show the same group's relative-strength movement over five sessions, **not money transferred between groups**.
+- Select a group for its details and price/ratio charts. The transition matrix counts primary industries shifting phases.
+
+Read [Methodology](docs/methodology.md) for definitions, thresholds and caveats.
+
+## Test and contribute
+
+```bash
 python -m unittest discover -s tests -v
 ```
 
-Open `output/dashboard.html` in a browser. Windows users may also double-click `run_demo.bat`. Demo data is synthetic, not actual NSE prices.
+The repository includes a GitHub Actions workflow for Python 3.10 and 3.12; it checks the original and new engines. Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and the [roadmap](docs/roadmap.md). Report missing groups, data-quality issues, calculation discrepancies or accessibility problems through GitHub issues, with a small reproducible artificial example.
 
-## Your own data
-
-Supply a UTF-8 CSV with one positive closing value per symbol and trading date:
-
-```csv
-date,symbol,close
-2026-01-01,NIFTY500,1000
-2026-01-01,NIFTY IT,1000
-```
-
-Use at least 64 trading sessions, aligned to the benchmark's calendar. For real-world comparisons, use consistently adjusted or total-return series as appropriate. Keep the data within the permissions of your provider; no licensed exchange/broker data is bundled.
-
-```bash
-python engine.py --input my_prices.csv --benchmark NIFTY500 --sectors "NIFTY IT" "NIFTY BANK" --out research
-```
-
-Omit `--sectors` to rank all non-benchmark series in the input. Additional benchmark indices may be analyzed in separate runs. Index names are user-defined; the starter does not ship an official NSE universe or constituent mapping.
-
-## Methodology
-
-- 1D/1W/1M/3M = 1/5/21/63 trading-session close-to-close percentage returns.
-- Relative return = 100 × (sector gross return / benchmark gross return − 1).
-- Strength = 21-session relative return; momentum = change in strength over five sessions, in percentage points.
-- Leading (strength ≥ 0, momentum ≥ 0), Weakening (strength ≥ 0, momentum < 0), Improving (strength < 0, momentum ≥ 0), Lagging (both < 0). These are custom research quadrants, not the proprietary RRG methodology.
-- Ranking = 20% weekly + 40% monthly + 40% quarterly relative return. Weights are initial heuristics, not empirically optimized.
-- Incomplete series are excluded and reported, not forward-filled. Latest date is the latest benchmark session in the input.
-
-## Roadmap
-
-1. Validated Nifty 50, Nifty 500, Bank Nifty, midcap, smallcap and microcap overview charts.
-2. Configurable expanded sector/industry universe (target: 81 groups, subject to a validated taxonomy and data rights).
-3. Provider adapters for permitted broker APIs; user-owned credentials and rate limits. Do not commit credentials or redistributable-restricted data.
-4. Historical rotation trails, constituent breadth, stock leadership, and optional volume analytics. Volume is not proof of institutional accumulation.
-5. Walk-forward validation, timestamped universe membership, transaction cost models, and optional alerting.
-
-No live API, institutional flow feed, stock recommendations, execution or backtested alpha claims are included in v0.1. This is research software, not financial advice.
-
-## Contributions
-
-Issues and pull requests are welcome. Include tests for calculations and never submit API credentials, personal information or restricted market data. Licensed under MIT; see LICENSE. The name does not imply affiliation with NSE or any broker.
+Licensed under [MIT](LICENSE). Independently developed; not endorsed by NSE or any broker. No trading recommendations, promised returns, or measured institutional money flow. This is research software and historical group membership/data-provider validation remains future work.

@@ -1,0 +1,82 @@
+id,category,name,kind
+01,Banking & Financial Services,Private Sector Banks,primary
+02,Banking & Financial Services,PSU Banks,primary
+03,Banking & Financial Services,Small Finance Banks,primary
+04,Banking & Financial Services,NBFC & Consumer Finance,primary
+05,Banking & Financial Services,Housing Finance,primary
+06,Banking & Financial Services,Life Insurance,primary
+07,Banking & Financial Services,General Insurance,primary
+08,Banking & Financial Services,Asset Management Companies,primary
+09,Banking & Financial Services,"Stockbroking, Exchanges & Depositories",primary
+10,Automobile & Transportation,Passenger Vehicles,primary
+11,Automobile & Transportation,Two & Three Wheelers,primary
+12,Automobile & Transportation,Commercial Vehicles,primary
+13,Automobile & Transportation,Tractors & Farm Equipment,primary
+14,Automobile & Transportation,Auto Components,primary
+15,Automobile & Transportation,Tyres,primary
+16,Automobile & Transportation,Electric Vehicles & Batteries,theme
+17,Automobile & Transportation,Logistics & Warehousing,primary
+18,Automobile & Transportation,Airlines & Airports,primary
+19,Technology & Communication,IT Services,primary
+20,Technology & Communication,Software Products & SaaS,primary
+21,Technology & Communication,Cloud Computing & Cybersecurity,theme
+22,Technology & Communication,Semiconductors & Electronics Manufacturing,primary
+23,Technology & Communication,Telecom Services,primary
+24,Technology & Communication,Telecom Equipment,primary
+25,Technology & Communication,Data Centres & Digital Infrastructure,theme
+26,Technology & Communication,Internet Platforms & Digital Services,primary
+27,Technology & Communication,Media & Entertainment,primary
+28,Healthcare & Pharmaceuticals,API & Bulk Drugs,primary
+29,Healthcare & Pharmaceuticals,Pharmaceutical Formulations,primary
+30,Healthcare & Pharmaceuticals,Biotechnology & Vaccines,primary
+31,Healthcare & Pharmaceuticals,CRAMS & CDMO,primary
+32,Healthcare & Pharmaceuticals,Hospitals & Healthcare Services,primary
+33,Healthcare & Pharmaceuticals,Diagnostic Laboratories,primary
+34,Healthcare & Pharmaceuticals,Medical Equipment & Devices,primary
+35,Energy & Power,Oil & Gas Exploration,primary
+36,Energy & Power,Petroleum Refining & Marketing,primary
+37,Energy & Power,Natural Gas Distribution,primary
+38,Energy & Power,Coal,primary
+39,Energy & Power,Conventional Power Generation,primary
+40,Energy & Power,Renewable Power Generation,primary
+41,Energy & Power,Power Transmission & Distribution,primary
+42,Energy & Power,Solar Equipment & Manufacturing,primary
+43,Energy & Power,Wind Energy Equipment,primary
+44,"Industrial, Defence & Infrastructure",Capital Goods & Industrial Machinery,primary
+45,"Industrial, Defence & Infrastructure",Electrical Equipment & Transformers,primary
+46,"Industrial, Defence & Infrastructure","Pumps, Valves & Fluid Control",primary
+47,"Industrial, Defence & Infrastructure",Industrial Automation,primary
+48,"Industrial, Defence & Infrastructure",Engineering & EPC,primary
+49,"Industrial, Defence & Infrastructure",Infrastructure & Construction,primary
+50,"Industrial, Defence & Infrastructure",Railway Equipment,primary
+51,"Industrial, Defence & Infrastructure",Defence & Aerospace,primary
+52,"Industrial, Defence & Infrastructure",Shipbuilding,primary
+53,"Industrial, Defence & Infrastructure",Ports & Shipping,primary
+54,"Industrial, Defence & Infrastructure",Real Estate,primary
+55,"Industrial, Defence & Infrastructure",Nuclear Power Supply Chain,theme
+56,"Metals, Chemicals & Materials",Iron & Steel,primary
+57,"Metals, Chemicals & Materials","Aluminium, Copper & Non-Ferrous Metals",primary
+58,"Metals, Chemicals & Materials",Mining & Minerals,primary
+59,"Metals, Chemicals & Materials",Ferro Alloys,primary
+60,"Metals, Chemicals & Materials",Cement,primary
+61,"Metals, Chemicals & Materials","Building Materials, Tiles & Ceramics",primary
+62,"Metals, Chemicals & Materials",Specialty Chemicals,primary
+63,"Metals, Chemicals & Materials",Commodity Chemicals,primary
+64,"Metals, Chemicals & Materials",Petrochemicals,primary
+65,"Metals, Chemicals & Materials",Plastics & Packaging,primary
+66,"Metals, Chemicals & Materials",Paper & Paper Products,primary
+67,Consumption & Services,FMCG & Packaged Foods,primary
+68,Consumption & Services,Personal & Household Care,primary
+69,Consumption & Services,Alcoholic Beverages,primary
+70,Consumption & Services,Tobacco,primary
+71,Consumption & Services,Consumer Durables & Appliances,primary
+72,Consumption & Services,Jewellery & Watches,primary
+73,Consumption & Services,Retail & E-commerce,primary
+74,Consumption & Services,Hotels & Tourism,primary
+75,Consumption & Services,Restaurants & QSR,primary
+76,Consumption & Services,Education & Training,primary
+77,Agriculture & Textiles,Seeds & Agricultural Products,primary
+78,Agriculture & Textiles,Fertilizers,primary
+79,Agriculture & Textiles,Agrochemicals & Pesticides,primary
+80,Agriculture & Textiles,Sugar & Ethanol,primary
+81,Agriculture & Textiles,Textiles & Apparel,primary
