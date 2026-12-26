@@ -37,7 +37,7 @@ EXAMPLE_C,19,21|25
 EXAMPLE_D,28,
 ```
 
-Use IDs in [the catalog](../data/industry_groups.csv). Each stock has exactly one primary group; optional theme IDs 16, 21, 25, 55 can be separated with a vertical bar. These examples are fictional. Do not include benchmark or market indices as constituents. The 81 names are a custom universe, and actual mappings should be independently reviewed against the business activity of each company. If a company cannot be assigned reliably, omit it and document coverage rather than guessing.
+For real company assignments, use the [evidence-first classification workflow](classification.md) to generate an analyst-reviewed local mapping and provenance audit. Use IDs in [the catalog](../data/industry_groups.csv). Each stock has exactly one primary group; optional theme IDs 16, 21, 25, 55 can be separated with a vertical bar. These examples are fictional. Do not include benchmark or market indices as constituents. The 81 names are a custom universe, and actual mappings should be independently reviewed against the business activity of each company. If a company cannot be assigned reliably, omit it and document coverage rather than guessing.
 
 ## Run
 

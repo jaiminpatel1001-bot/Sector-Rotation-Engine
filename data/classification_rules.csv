@@ -1,0 +1,82 @@
+group_id,activity_terms
+01,private sector bank|private commercial banking
+02,public sector bank|state owned bank|government owned bank
+03,small finance bank
+04,consumer lending|vehicle financing|personal lending|non banking financial company|microfinance lending
+05,housing finance|mortgage lending
+06,life insurance|life assurance
+07,general insurance|non life insurance|health insurance underwriting
+08,asset management|mutual fund management|investment management
+09,stockbroking|securities brokerage|stock exchange operation|securities depository
+10,passenger car manufacturing|passenger vehicle manufacture|sport utility vehicle
+11,two wheeler manufacturing|motorcycle manufacturing|scooter manufacturing|three wheeler manufacturing
+12,commercial vehicle manufacturing|truck manufacturing|bus manufacturing
+13,tractor manufacturing|farm machinery|agricultural equipment
+14,automotive components|automotive parts|vehicle components|auto parts
+15,tyre manufacturing|tire manufacturing
+16,electric vehicle|traction battery|electric mobility|ev battery
+17,freight logistics|warehousing|third party logistics|cargo transport|courier services
+18,airline operations|airport operation|air passenger transport
+19,it consulting|it services|technology outsourcing|software consulting
+20,software product|software as a service|enterprise software licensing
+21,cloud computing|cybersecurity|cloud security
+22,semiconductor fabrication|semiconductor design|electronics manufacturing services|electronic assembly
+23,mobile network operator|telecom services|fixed line telecommunications
+24,telecom equipment|network equipment manufacturing|telecommunications hardware
+25,data centre|data center|digital infrastructure
+26,online marketplace|internet platform|digital platform services
+27,film production|broadcasting|television programming|digital entertainment|media publishing
+28,active pharmaceutical ingredient|bulk drug manufacturing|pharmaceutical api
+29,pharmaceutical formulations|generic drug manufacturing|finished dosage forms
+30,biotechnology research|vaccine manufacturing|biologic drug development
+31,contract research|contract development and manufacturing|pharmaceutical contract manufacturing
+32,hospital operation|hospital services|clinical care services
+33,diagnostic laboratory|pathology testing|diagnostic imaging
+34,medical devices|medical equipment|surgical instruments
+35,oil exploration|gas exploration|crude oil production|upstream petroleum
+36,petroleum refining|fuel retail|oil marketing|refinery operation
+37,city gas distribution|gas transmission|gas distribution network
+38,coal mining|coal production
+39,thermal power generation|hydroelectric power generation|conventional power generation
+40,renewable power generation|solar power generation|wind power generation
+41,power transmission|electricity distribution|electric utility distribution
+42,solar module manufacturing|solar cell manufacturing|photovoltaic equipment
+43,wind turbine manufacturing|wind turbine components
+44,industrial machinery|machine tools|capital equipment|industrial machine manufacturing
+45,transformer manufacturing|electrical equipment|switchgear
+46,pump manufacturing|valve manufacturing|fluid control|industrial pumps
+47,industrial automation|process control systems|factory automation
+48,engineering procurement and construction|epc contracting|engineering contracting
+49,civil construction|road construction|bridge construction|infrastructure development
+50,railway equipment|railway rolling stock|rail signalling|railway components
+51,defence equipment|defense equipment|aerospace components|military systems
+52,shipbuilding|ship repair|marine vessel construction
+53,port operation|shipping services|sea freight
+54,real estate development|commercial property|residential property development
+55,nuclear power plant components|nuclear reactor equipment|nuclear grade components|nuclear plant engineering
+56,steel manufacturing|iron and steel production|steel rolling
+57,aluminium production|copper smelting|zinc smelting|non ferrous metal production
+58,metal ore mining|mineral extraction|iron ore mining
+59,ferro alloy production|ferroalloy manufacturing|ferromanganese
+60,cement manufacturing|clinker production
+61,ceramic tiles|sanitaryware manufacturing|building materials|glass manufacturing
+62,specialty chemicals|performance chemicals|fine chemicals
+63,commodity chemicals|basic chemicals|industrial chemical production
+64,petrochemical manufacturing|petrochemical production|polymer feedstock
+65,plastic packaging|plastic products|packaging manufacturing
+66,paper manufacturing|paperboard manufacturing|pulp production
+67,packaged foods|food processing|dairy products|edible oil|snack manufacturing
+68,personal care products|household cleaning products|cosmetic products
+69,alcoholic beverages|brewing|distilling|spirits manufacturing
+70,tobacco products|cigarette manufacturing
+71,consumer appliances|household appliances|consumer electronics retail manufacturing
+72,jewellery manufacturing|jewelry manufacturing|jewellery retail|watch manufacturing
+73,retail stores|e commerce retail|department stores|consumer retail
+74,hotel operation|resort operation|tourism services
+75,restaurant operation|quick service restaurant|food service chain
+76,education services|training services|vocational education
+77,seed production|seed breeding|agricultural produce
+78,fertilizer manufacturing|fertiliser manufacturing|plant nutrient production
+79,agrochemical manufacturing|pesticide manufacturing|crop protection
+80,sugar manufacturing|ethanol production|sugar mill
+81,textile manufacturing|apparel manufacturing|yarn production|garment production

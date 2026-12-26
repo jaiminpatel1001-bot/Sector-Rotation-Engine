@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.2.1
+- Independent activity-based classification rules for 81 groups.
+- Local-only evidence intake, suggestion and manual review workflow, approved membership export and provenance audit.
+- Public data policy, ignored private data workspace and conservative tracked-filename guard.
+- No real company list, restricted data or third-party compilation bundled.
+
 ## v0.2
 - Custom 81-group catalog (77 primary industries, 4 themes) and six-index market overview.
 - Standard-library CSV analysis, coverage validation, daily rebalanced basket series and relative returns through one year.

@@ -10,4 +10,6 @@ Thank you for considering a contribution. This is a newly established open-sourc
 
 Good first contributions include improving data validation, testing missing histories, accessibility, documentation, and adding transparent examples. Proposed strategy changes should be accompanied by a reproducible methodology, not unsupported promises of returns.
 
+Before staging changes, read [the public data policy](DATA_POLICY.md). Supply fictional examples for classification contributions; never contribute real company membership files from a provider. Run `python check_public_data.py` after staging.
+
 Security disclosures: see [SECURITY.md](SECURITY.md).

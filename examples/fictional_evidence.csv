@@ -1,0 +1,7 @@
+symbol,activity_summary,revenue_pct,period_end,source_type,source_ref,verified_on,rights_basis,rights_note
+DEMO_PUMP,industrial pumps and nuclear power plant components,100,2025-03-31,fictional_demo,Invented example,2025-04-01,fictional_demo,No real company or source
+DEMO_BANK,private sector bank,100,2025-03-31,fictional_demo,Invented example,2025-04-01,fictional_demo,No real company or source
+DEMO_DIVERSE,industrial machinery,45,2025-03-31,fictional_demo,Invented example,2025-04-01,fictional_demo,No real company or source
+DEMO_DIVERSE,hotel operation,35,2025-03-31,fictional_demo,Invented example,2025-04-01,fictional_demo,No real company or source
+DEMO_DIVERSE,unclassified business,20,2025-03-31,fictional_demo,Invented example,2025-04-01,fictional_demo,No real company or source
+DEMO_UNKNOWN,solar module manufacturing,,2025-03-31,fictional_demo,Invented example,2025-04-01,fictional_demo,No real company or source

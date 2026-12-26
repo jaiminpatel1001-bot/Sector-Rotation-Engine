@@ -1,6 +1,6 @@
 # Sector Rotation Engine
 
-**v0.2 · Open-source quantitative sector rotation and relative strength engine for Indian stock markets.**
+**v0.2.1 · Open-source quantitative sector rotation and relative strength engine for Indian stock markets.**
 
 A transparent, dependency-free Python research workspace for comparing market indices, primary industries and overlapping investment themes. Built for developers, students and independent researchers who need reproducible calculations rather than black-box scores.
 
@@ -36,13 +36,17 @@ Open `output/dashboard.html` in your browser, or double-click `run_demo.bat` on 
 | Exports | Rankings, leaders, market overview, rotation history and excluded-constituent CSV files |
 | Coverage controls | Missing histories excluded, minimum coverage and minimum member thresholds; no fabricated fill values |
 
+## Independent stock classification (v0.2.1)
+
+Build your own stock-to-industry mappings using business activity and revenue evidence. The local classifier covers all 81 groups, produces unapproved suggestions, requires a documented manual review for every included stock, and exports a private audit trail. It does not scrape or ship an external membership list. See [classification workflow](docs/classification.md) and [public data policy](DATA_POLICY.md).
+
 ## Run with your own data
 
 ```bash
 python rotation.py --prices private_data/prices.csv --memberships private_data/memberships.csv --benchmark NIFTY500 --out research
 ```
 
-See [Data format and provider integration](docs/data-guide.md). The engine accepts user-authorized historical closing prices and optional share volume. It does not fetch or redistribute exchange/broker feeds. No actual constituent list is bundled; populate the membership CSV using a validated mapping and the [81-group catalog](data/industry_groups.csv). Index identifiers are documented in the data guide.
+See [Data format and provider integration](docs/data-guide.md). The engine accepts user-authorized historical closing prices and optional share volume. It does not fetch or redistribute exchange/broker feeds. No actual constituent list is bundled; generate the membership CSV using the evidence-first classifier and a validated mapping and the [81-group catalog](data/industry_groups.csv). Index identifiers are documented in the data guide.
 
 Every input stock must have one primary group; add optional theme tags separately. Themes are ranked separately, so they do not inflate aggregate primary-sector counts. Use consistent split/dividend adjustment conventions and dates. No live broker API or order execution is implemented.
 
@@ -64,4 +68,4 @@ python -m unittest discover -s tests -v
 
 The repository includes a GitHub Actions workflow for Python 3.10 and 3.12; it checks the original and new engines. Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and the [roadmap](docs/roadmap.md). Report missing groups, data-quality issues, calculation discrepancies or accessibility problems through GitHub issues, with a small reproducible artificial example.
 
-Licensed under [MIT](LICENSE). Independently developed; not endorsed by NSE or any broker. No trading recommendations, promised returns, or measured institutional money flow. This is research software and historical group membership/data-provider validation remains future work.
+Original code and documentation licensed under [MIT](LICENSE); no third-party data rights are granted. See [data policy](DATA_POLICY.md). Independently developed; not endorsed by NSE or any broker. No trading recommendations, promised returns, or measured institutional money flow. This is research software and historical group membership/data-provider validation remains future work.

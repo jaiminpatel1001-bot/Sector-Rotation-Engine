@@ -1,0 +1,5 @@
+symbol,primary_group,themes,review_status,reviewed_on,reviewer,reason
+DEMO_PUMP,46,55,approved,2025-04-01,Fictional reviewer,Fictional pump activity and nuclear exposure for demonstration
+DEMO_BANK,01,,approved,2025-04-01,Fictional reviewer,Fictional private banking activity
+DEMO_DIVERSE,,,excluded,2025-04-01,Fictional reviewer,No clear dominant activity
+DEMO_UNKNOWN,,,pending,2025-04-01,Fictional reviewer,Revenue evidence missing

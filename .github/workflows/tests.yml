@@ -13,6 +13,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
+      - run: python check_public_data.py
       - run: python -m unittest discover -s tests -v
       - run: python engine.py --out output/v01
       - run: python rotation.py --out output/v02
+      - run: python classify.py suggest --evidence examples/fictional_evidence.csv --out private_data/ci
+      - run: python classify.py build --evidence examples/fictional_evidence.csv --reviews examples/fictional_reviews.csv --out private_data/ci
